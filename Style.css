@@ -1,0 +1,74 @@
+<style>
+    body  {font-family: Arial, sans-serif;
+    background-color: rgb(66, 66, 68);
+    }
+
+    .container { max-width: 800px;
+                margin: 50px auto;
+                background: #ce1414;
+                padding: 20px 30px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px; rgbba(0,0,0,0.1)
+
+    }
+
+
+h1 {
+    text-align: center ;
+    color: #333;
+}
+
+
+h2 { color: rgb(224, 205, 26);
+    margin-top: 20px;
+}
+
+p { line-height: 1.6;
+    color: rgb(224, 235, 7);
+}
+
+ul { padding-left: 20px;
+}
+
+li { margin-bottom: 8px;
+}
+
+a { color: beige;
+}
+
+a { color: rgb(222, 205, 26);
+    text-decoration: none;
+}
+
+
+
+
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
